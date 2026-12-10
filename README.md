@@ -1,23 +1,46 @@
 <div align="center">
-  <img src="assets/brand/icon-full-bg.png" alt="Alhuda Platform Logo" width="112" />
-  <h1>ALHUDA | الهدى</h1>
+  <img src="images/og-image.jpg" alt="Alhuda Platform Banner" width="100%" />
+  <br /><br />
+  <img src="assets/brand/icon-transparent.png" alt="Alhuda Platform Logo" width="96" />
+  <h1>ALHUDA | الهُدى</h1>
   <h3>A Connected Learning Experience for Arabic Language Students</h3>
   <p><strong>العربي بقى أسهل — Learn with clarity. Grow with confidence.</strong></p>
+
   <p>
-    <a href="https://alhuda-ar.github.io/">Official Platform</a> ·
-    <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/releases">Download Apps</a> ·
-    <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/issues">Issues & Suggestions</a>
+    <a href="https://alhuda-ar.github.io/">
+      <img src="https://img.shields.io/badge/Official_Platform-alhuda--ar.github.io-1E3E38?style=for-the-badge&logo=googlechrome&logoColor=D3A667" alt="Official Platform" />
+    </a>
+    <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/android.1.0.0">
+      <img src="https://img.shields.io/badge/Android-v1.0.0-1E3E38?style=for-the-badge&logo=android&logoColor=D3A667" alt="Android Release" />
+    </a>
+    <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/windows.1.0.0">
+      <img src="https://img.shields.io/badge/Windows-v1.0.0-1E3E38?style=for-the-badge&logo=windows&logoColor=D3A667" alt="Windows Release" />
+    </a>
   </p>
+
   <p>
     <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/stargazers">
-      <img src="https://img.shields.io/github/stars/alhuda-ar/alhuda-ar.github.io?style=for-the-badge&logo=github&label=Stars" alt="GitHub Stars" />
+      <img src="https://img.shields.io/github/stars/alhuda-ar/alhuda-ar.github.io?style=flat-square&logo=github&color=D3A667&labelColor=1E3E38" alt="GitHub Stars" />
     </a>
     <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/network/members">
-      <img src="https://img.shields.io/github/forks/alhuda-ar/alhuda-ar.github.io?style=for-the-badge&logo=github&label=Forks" alt="GitHub Forks" />
+      <img src="https://img.shields.io/github/forks/alhuda-ar/alhuda-ar.github.io?style=flat-square&logo=github&color=D3A667&labelColor=1E3E38" alt="GitHub Forks" />
     </a>
     <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/commits/main">
-      <img src="https://img.shields.io/github/last-commit/alhuda-ar/alhuda-ar.github.io?style=for-the-badge&logo=github" alt="Last Commit" />
+      <img src="https://img.shields.io/github/last-commit/alhuda-ar/alhuda-ar.github.io?style=flat-square&logo=github&color=D3A667&labelColor=1E3E38" alt="Last Commit" />
     </a>
+    <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/issues">
+      <img src="https://img.shields.io/github/issues/alhuda-ar/alhuda-ar.github.io?style=flat-square&logo=github&color=D3A667&labelColor=1E3E38" alt="Issues" />
+    </a>
+  </p>
+
+  <p>
+    <a href="#-about-alhuda">About</a> ·
+    <a href="#-supported-grades">Grades</a> ·
+    <a href="#-three-ways-to-learn">Platforms</a> ·
+    <a href="#-student-features">Student Features</a> ·
+    <a href="#-teaching--admin-tools">Admin Tools</a> ·
+    <a href="#-getting-started">Getting Started</a> ·
+    <a href="#-releases">Releases</a>
   </p>
 </div>
 
@@ -25,121 +48,186 @@
 
 ## ✨ About Alhuda
 
-**Alhuda is more than a website — it is a connected digital learning platform** built to make Arabic language education more accessible, organized, and engaging for preparatory and secondary school students.
+<table>
+  <tr>
+    <td width="70%" valign="top">
+      <p><strong>Alhuda is more than a website — it is a connected digital learning platform</strong> built by <strong>Miss Nour El-Hoda (ميس نور الهدى)</strong> to make Arabic language education more accessible, organized, and engaging for preparatory and secondary school students.</p>
+      <p>The platform brings lessons, study materials, courses, assessments, student services, and teacher communication together in one place. Students can access their learning journey through the web, Android, or Windows, while the teaching team manages educational content and follows up on student activity from a dedicated dashboard.</p>
+      <hr />
+      <p dir="rtl"><strong>الهدى بتجمع رحلة الطالب التعليمية في مكان واحد؛ من مشاهدة الشرح وتحميل المذكرات، لحد متابعة الكورسات والامتحانات والتنبيهات.</strong></p>
+      <p dir="rtl">بدأت الفكرة من احتياج حقيقي لتجربة تعليمية مترابطة بإشراف <strong>ميس نور الهدى</strong> (خبرة +8 سنوات في تدريس اللغة العربية للمرحلتين الإعدادية والثانوية) بدل الاعتماد على روابط ومصادر متفرقة. صُممت المنصة لتكون نقطة الوصول الأساسية للطالب، وتمنح فريق التدريس مساحة منظمة لإدارة المحتوى والتواصل والمتابعة.</p>
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="images/nour-el-hoda-480.webp" alt="Miss Nour El-Hoda" width="220" />
+      <br />
+      <sub><strong>ميس نور الهدى</strong><br />معلمة لغة عربية للمرحلتين الإعدادية والثانوية</sub>
+    </td>
+  </tr>
+</table>
 
-The platform brings lessons, study materials, courses, assessments, student services, and teacher communication together in one place. Students can access their learning journey through the web, Android, or Windows, while the teaching team manages educational content and follows up on student activity from a dedicated dashboard.
+---
 
-**الهدى بتجمع رحلة الطالب التعليمية في مكان واحد؛ من مشاهدة الشرح وتحميل المذكرات، لحد متابعة الكورسات والامتحانات والتنبيهات.**
+## 📚 Supported Grades
 
-بدأت الفكرة من احتياج حقيقي لتجربة تعليمية مترابطة بدل الاعتماد على روابط ومصادر متفرقة. لذلك صُممت المنصة لتكون نقطة الوصول الأساسية للطالب، وتمنح فريق التدريس مساحة منظمة لإدارة المحتوى والتواصل والمتابعة. الهدف مش مجرد نقل الدروس إلى شاشة؛ الهدف هو تسهيل رحلة التعلّم نفسها، وجعل الوصول للمعلومة والخدمة التعليمية أوضح وأسرع.
+<p>Structured learning paths tailored for preparatory and secondary Arabic language curricula:</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="images/prep-1-480.webp" alt="First Year Preparatory" width="100%" />
+      <br /><strong>1st Preparatory</strong><br /><sub>الصف الأول الإعدادي</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/prep-2-480.webp" alt="Second Year Preparatory" width="100%" />
+      <br /><strong>2nd Preparatory</strong><br /><sub>الصف الثاني الإعدادي</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/prep-3-480.webp" alt="Third Year Preparatory" width="100%" />
+      <br /><strong>3rd Preparatory</strong><br /><sub>الصف الثالث الإعدادي</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="images/sec-1-480.webp" alt="First Year Secondary" width="100%" />
+      <br /><strong>1st Secondary</strong><br /><sub>الصف الأول الثانوي</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/sec-2-480.webp" alt="Second Year Secondary" width="100%" />
+      <br /><strong>2nd Secondary</strong><br /><sub>الصف الثاني الثانوي</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/student-480.webp" alt="Student Learning Journey" width="100%" />
+      <br /><strong>Connected Portal</strong><br /><sub>رحلة تعليمية متكاملة</sub>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 🌐 Three Ways to Learn
 
 | Experience | What it offers | Access |
 |---|---|---|
 | **Web Platform** | Full learning platform, student portal, and administrative dashboard. | [Open Alhuda](https://alhuda-ar.github.io/) |
-| **Android App** | A mobile-first experience with app navigation and notification support. | [Android Release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/android.1.0.0) |
-| **Windows App** | A dedicated desktop experience for Windows users. | [Windows Release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/windows.1.0.0) |
+| **Android App** | A mobile-first experience with bottom navigation and push notification support. | [Android Release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/android.1.0.0) |
+| **Windows App** | A dedicated desktop experience tailored for Windows users. | [Windows Release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/windows.1.0.0) |
 
 ### One platform. Multiple screens. One learning journey.
 
 The web platform is the central learning destination. The Android and Windows apps bring that same platform experience to students on their preferred devices, with layouts and navigation adapted to each environment.
 
-**اختار الطريقة الأنسب ليك:** استخدم الموقع من المتصفح، أو ثبّت تطبيق Android للموبايل، أو تطبيق Windows للكمبيوتر. في كل الحالات، بتوصل لنفس المنصة وحساب الطالب والمحتوى المتاح له، مع اختلاف طريقة العرض والتنقل بما يناسب الجهاز.
+> **اختار الطريقة الأنسب ليك:** استخدم الموقع من المتصفح، أو ثبّت تطبيق Android للموبايل، أو تطبيق Windows للكمبيوتر. في كل الحالات، بتوصل لنفس المنصة وحساب الطالب والمحتوى المتاح له، مع اختلاف طريقة العرض والتنقل بما يناسب الجهاز.
 
-الموقع مناسب للوصول السريع من أي متصفح، وتطبيق Android بيقدم تجربة مخصصة للموبايل بشريط تنقل سفلي، أما نسخة Windows فموجهة للاستخدام على شاشة الكمبيوتر وبتحافظ على نمط التنقل المناسب لسطح المكتب. اختلاف الجهاز مش معناه اختلاف رحلة التعلم؛ الحساب والخدمات مرتبطة بالمنصة نفسها.
+---
 
 ## 🎓 Student Features
 
-- **Video Lessons** — Browse educational videos organized by grade and learning path.
-- **Notes & Study Materials** — Access lesson notes, worksheets, and shared PDF resources.
-- **Courses** — Explore available courses and access their related videos and files according to enrollment.
-- **Exams & Assessments** — Take available assessments, track attempts, and review results. Essay questions can be reviewed by the teaching team.
-- **Student Dashboard** — Find your profile, learning sections, course information, and available student services in one place.
-- **Fees & Wallet Information** — Review course-related payment information and wallet balance when enabled for your account.
-- **Center Schedule** — View schedule information made available to your student account.
-- **Notification Center** — Keep up with new lessons, exam and assignment reminders, and messages from the platform.
-- **YouTube Access** — Visit the educational channel directly from the mobile app experience.
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <ul>
+        <li><strong>Video Lessons</strong> — Browse educational videos organized by grade and learning path.</li>
+        <li><strong>Notes &amp; Study Materials</strong> — Access lesson notes, worksheets, and shared PDF resources.</li>
+        <li><strong>Courses</strong> — Explore available courses and access their related videos and files according to enrollment.</li>
+        <li><strong>Exams &amp; Assessments</strong> — Take available assessments, track attempts, and review results (including teacher-reviewed essay questions).</li>
+        <li><strong>Student Dashboard</strong> — Find your profile, learning sections, course information, and available student services in one place.</li>
+        <li><strong>Fees &amp; Wallet Information</strong> — Review course-related payment information and wallet balance when enabled for your account.</li>
+        <li><strong>Center Schedule</strong> — View schedule information made available to your student account.</li>
+        <li><strong>Notification Center</strong> — Keep up with new lessons, exam and assignment reminders, and platform messages.</li>
+        <li><strong>YouTube Access</strong> — Visit the educational channel directly from the mobile app experience.</li>
+      </ul>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="images/auth-side.webp" alt="Alhuda Student Experience" width="100%" />
+      <br />
+      <sub>بوابة الطالب الموحدة</sub>
+    </td>
+  </tr>
+</table>
 
+> [!NOTE]
 > **كل طالب له مساحة خاصة به:** المحتوى والخدمات الظاهرة بتختلف حسب الصف الدراسي، الاشتراكات، وما يتم إتاحته من خلال إدارة المنصة.
 
-من لوحة الطالب يقدر المستخدم ينتقل بين الأقسام التعليمية ويتابع المتاح لحسابه. الفكرة إن الفيديوهات والمذكرات والكورسات والامتحانات وخدمات الطالب تكون منظمة بدل ما يحتاج يدور عليها في أكثر من مكان. بعض الأقسام بتظهر تفاصيلها حسب تفعيلها وبيانات الطالب.
-
-التجربة مصممة بحيث الطالب يبدأ من حسابه، يعرف المحتوى المتاح له، ويرجع بسهولة للفيديوهات أو الملفات أو الامتحانات. ومع وجود مركز الإشعارات، يقدر يتابع المستجدات المهمة من غير ما يفوته إعلان متعلق بصفه أو دراسته.
+---
 
 ## 🧑‍🏫 Teaching & Admin Tools
 
 Alhuda also includes an administrative experience that helps the teaching team manage the educational journey:
 
-- Organize video lessons and study files by grade.
-- Manage course information, pricing, videos, and associated resources.
-- Create and manage exams, questions, attempts, and results.
-- Review student engagement, including recorded video activity and course subscriptions.
-- Send platform announcements and notifications to all students or selected grade groups.
-- Review and grade essay-style answers where applicable.
+- **Content Organization** — Organize video lessons and study files by grade.
+- **Course Management** — Manage course information, pricing, videos, and associated resources.
+- **Exams & Grading** — Create and manage exams, questions, attempts, results, and essay-style grading.
+- **Student Follow-Up** — Review student engagement, including recorded video activity and course subscriptions.
+- **Targeted Announcements** — Send platform announcements and notifications to all students or selected grade groups.
 
 **The goal is simple:** less fragmentation between teaching, content delivery, assessment, and student follow-up.
 
-ومن جهة الإدارة، تقدر المعلمة وفريق العمل ينظموا المحتوى حسب الصف، يضيفوا الموارد التعليمية، ويتابعوا تفاعل الطلاب ونتائجهم من مكان واحد. كما تتيح أدوات الإدارة إرسال التنبيهات المناسبة للفئة المستهدفة، بدل الاعتماد على إعلان عام لا يراعي اختلاف الصفوف.
-
-ده بيساعد فريق التدريس يحافظ على ترتيب المحتوى، ويحدّث المواد التعليمية عند الحاجة، ويتابع استخدام الطلاب للمنصة. كما إن تنظيم الإشعارات حسب النوع والصف بيخلي التواصل أوضح وأكثر ارتباطًا باحتياج كل مجموعة من الطلاب.
+---
 
 ## 🔔 Notifications That Keep Students Connected
 
-The notification experience combines an in-platform notification center with mobile push-notification support.
-
-Current notification categories include:
+The notification experience combines an in-platform notification center with mobile push-notification support:
 
 - **New Lessons** — Updates about newly available lessons and educational videos.
 - **Exams & Assignments** — Important assessment reminders.
 - **Messages** — Announcements and messages from the teaching team.
 
-Administrators can target all students or selected grade groups. On Android, push delivery uses Firebase Cloud Messaging, with the platform's notification service handling the send request.
+Administrators can target all students or selected grade groups. On Android, push delivery uses **Firebase Cloud Messaging**, with the platform's notification service handling the send request.
 
-مركز الإشعارات بيجمع التنبيهات داخل المنصة، وبيساعد الطالب يلاحظ الجديد أول ما يدخل. وعند تفعيل صلاحيات الإشعارات على Android، يمكن للتطبيق استقبال تنبيهات الدفع المدعومة. محتوى الإشعار ورابطه بيتحددوا من لوحة الإدارة حسب نوع التنبيه.
+---
 
 ## 📲 Getting Started
 
-### Android
+<details open>
+<summary><strong>📱 Android Installation</strong></summary>
 
 1. Open the [Android 1.0.0 release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/android.1.0.0).
 2. Download **Alhuda-APK.zip** and extract it on your device.
-3. Open the APK file and follow Android's installation steps. Android may ask you to allow installation from the app used to open the file.
-4. Launch **الهدى**, sign in through the available student access flow, and explore your dashboard.
-5. Allow notifications when prompted so you can receive supported updates.
+3. Open the APK file and follow Android's installation steps (allow installation from the source app if prompted).
+4. Launch **الهدى**, sign in through the student access flow, and explore your dashboard.
+5. Allow notifications when prompted to receive supported updates.
 
-### Windows
+</details>
+
+<details>
+<summary><strong>💻 Windows Installation</strong></summary>
 
 1. Open the [Windows 1.0.0 release](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/windows.1.0.0).
 2. Download **Alhuda-Windows-app.zip** and extract the archive.
 3. Run the installer or application included in the archive and complete the setup steps.
 4. Launch Alhuda and sign in with your student account.
 
-### Web
+</details>
 
-Visit **[alhuda-ar.github.io](https://alhuda-ar.github.io/)** from a modern browser. Sign in to access the student dashboard and the content available for your account.
+<details>
+<summary><strong>🌐 Web Access</strong></summary>
 
-**Important:** Alhuda uses online services for account access, learning content, and synchronized platform features. An active internet connection is required for these services.
+Visit **[alhuda-ar.github.io](https://alhuda-ar.github.io/)** from a modern browser and sign in to access the student dashboard and the content available for your account.
 
-للبداية، افتح النسخة المناسبة لجهازك، وسجّل الدخول من خلال حساب الطالب أو وسيلة التسجيل المعتمدة. بعد الدخول، افتح بروفايلك واختار القسم اللي محتاجه. ولو واجهتك مشكلة في التثبيت أو الدخول، راجع فريق المنصة بدل مشاركة بيانات حسابك مع أي شخص.
+</details>
+
+> [!IMPORTANT]
+> Alhuda uses online services for account access, learning content, and synchronized platform features. An active internet connection is required. ولو واجهتك مشكلة في التثبيت أو الدخول، تواصل مع فريق المنصة بدل مشاركة بيانات حسابك مع أي شخص.
+
+---
 
 ## 🛠️ Technology
 
 The project combines a web-based learning experience with platform-specific application delivery:
 
-- **Frontend:** HTML, CSS, and JavaScript.
-- **Authentication & Data:** Firebase Authentication and Cloud Firestore.
-- **Android Runtime:** Capacitor-based application delivery.
-- **Windows Runtime:** Electron-based desktop application delivery.
-- **Push Notifications:** Firebase Cloud Messaging, connected to the platform's notification service.
-- **Web Hosting:** GitHub Pages.
-- **Application Distribution:** GitHub Releases.
+| Layer | Technology |
+|---|---|
+| **Frontend** | HTML, CSS, and JavaScript |
+| **Authentication & Data** | Firebase Authentication & Cloud Firestore |
+| **Android Runtime** | Capacitor |
+| **Windows Runtime** | Electron |
+| **Push Notifications** | Firebase Cloud Messaging |
+| **Web Hosting** | GitHub Pages |
+| **App Distribution** | GitHub Releases |
 
-The public repository contains the website source, shared app-mode and notification scripts, branding assets, and Android icon resources. Ready-to-install Android and Windows packages are published separately in the **Releases** section.
+The public repository contains the website source, shared app-mode and notification scripts, branding assets, and Android icon resources. Ready-to-install Android and Windows packages are published separately in **Releases**.
 
-المشروع بيعتمد على واجهة ويب مشتركة، مع تهيئة تجربة الاستخدام لكل نظام. خدمات Firebase مسؤولة عن تسجيل الدخول والبيانات، بينما تُستخدم أدوات التغليف لتقديم نسخ Android وWindows. أما ملفات التثبيت الجاهزة فبتتوزع من خلال صفحة الإصدارات.
-
-التقسيم ده بيساعد على توحيد تجربة الطالب وتقليل تكرار التطوير بين المنصات، مع الاحتفاظ بإمكانية تخصيص عناصر الاستخدام للموبايل والكمبيوتر. ملفات الإصدارات الجاهزة منفصلة عن ملفات الموقع الأساسية، وده بيسهّل على الطالب الوصول للنسخة المناسبة بدون الحاجة لأدوات برمجية.
+---
 
 ## 📦 Releases
 
@@ -148,15 +236,20 @@ The public repository contains the website source, shared app-mode and notificat
 | Android | `1.0.0` | `Alhuda-APK.zip` | [Download](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/android.1.0.0) |
 | Windows | `1.0.0` | `Alhuda-Windows-app.zip` | [Download](https://github.com/alhuda-ar/alhuda-ar.github.io/releases/tag/windows.1.0.0) |
 
-For future updates, use the Releases page to find the latest published package and its installation notes.
+> يفضل دائمًا تنزيل التطبيق من صفحة الإصدارات الرسمية للمشروع والتأكد من اختيار الملف المناسب لنظام التشغيل.
 
-يفضل دائمًا تنزيل التطبيق من صفحة الإصدارات الرسمية للمشروع، والتأكد من اختيار الملف المناسب لنظام التشغيل. عند صدور تحديث جديد، راجع ملاحظات الإصدار قبل التثبيت، واحتفظ بحسابك وبيانات الدخول في مكان آمن.
+---
 
 ## 🗂️ Repository Overview
 
 ```text
 .
 ├── index.html              # Main web platform
+├── 404.html                # Custom 404 page
+├── robots.txt              # Search engine directives
+├── sitemap.xml             # Site map for indexing
+├── alhuda icon.png         # Root brand icon
+├── profile photo.jpg       # Teacher profile photo
 ├── app/
 │   ├── app-mode.js         # App-specific navigation and behavior
 │   ├── app-mode.css        # App experience styling
@@ -166,38 +259,37 @@ For future updates, use the Releases page to find the latest published package a
 │   ├── icon-512.png        # High-resolution app icon
 │   └── logo-mark.png       # Brand mark
 ├── assets/
-│   ├── brand/              # Brand icon variations
+│   ├── icon-1024.png       # Master 1024px icon
+│   ├── brand/              # Brand icon variations (full-bg & transparent)
 │   └── android-res/        # Android launcher and notification resources
-├── images/                 # Platform imagery
+├── images/                 # Hero banner, teacher, student & grade cards
 └── site/                   # Site deployment copy
 ```
+
+---
 
 ## 🤝 Feedback & Suggestions
 
 Alhuda is a living educational platform. Feedback from students, educators, and developers helps identify what can be clearer, smoother, and more useful.
 
 - Found a technical issue? [Open an issue](https://github.com/alhuda-ar/alhuda-ar.github.io/issues).
-- Have an idea that could improve the student experience? Share it with a clear description and, when possible, steps to reproduce or a suggested solution.
-- Please do not include student personal information, account details, passwords, private records, or any other sensitive data in public issues.
+- Have an idea that could improve the student experience? Share a clear description and, when possible, steps to reproduce or a suggested solution.
+- Please do not include student personal information, account details, passwords, private records, or any sensitive data in public issues.
 
-بنرحب بالملاحظات والاقتراحات اللي تساعد على تحسين تجربة الطالب. عند الإبلاغ عن مشكلة، اكتب الخطوات اللي بتوصل ليها والنتيجة المتوقعة والنتيجة اللي ظهرت، من غير إرفاق أي بيانات شخصية أو معلومات دخول.
+---
 
 ## 🔐 Content, Privacy & Project Use
 
-- Student accounts and platform data are intended for their authorized educational use. Do not attempt to access another student's account or information.
+- Student accounts and platform data are intended for authorized educational use only. Do not attempt to access another student's account or information.
 - Educational videos, course materials, documents, brand assets, and teacher-owned content must not be copied, redistributed, sold, or republished without written permission from the rights holder.
 - Never commit Firebase service credentials, signing keystores, passwords, API secrets, or private student data to the repository.
 - **No open-source license is currently included in this repository.** Public visibility does not grant permission to reuse its code, content, or visual assets. Contact the project owner for permission before reuse.
 
 ---
 
-## ⭐ Support the Project
-
-If you find Alhuda useful, appreciate the work behind it, or simply want to support accessible digital education, please consider giving this repository a **Star**.
-
-A star helps more people discover the project and encourages the continued improvement of its learning experience.
-
 <div align="center">
+  <img src="assets/brand/icon-full-bg.png" alt="Alhuda Logo" width="64" />
+  <br /><br />
   <a href="https://github.com/alhuda-ar/alhuda-ar.github.io/stargazers">
     <img src="https://img.shields.io/badge/⭐%20Star%20this%20project-on%20GitHub-1E3E38?style=for-the-badge" alt="Star Alhuda on GitHub" />
   </a>
