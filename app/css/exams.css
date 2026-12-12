@@ -1,0 +1,52 @@
+.xo{position:fixed;inset:0;z-index:400;overflow:auto;background:#0f1f1c;color:#eaf3f0;padding:20px 14px;direction:rtl}.xo[hidden]{display:none}
+.xw{max-width:760px;margin:0 auto}.xh{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:#0f1f1c;padding:10px 0;z-index:2;border-bottom:1px solid #2b4a43;margin-bottom:14px}
+.xtm{font:700 1.4rem/1 monospace;background:#1d3a34;padding:8px 14px;border-radius:12px;direction:ltr}.xtm.low{background:#7a2323;color:#fff}
+.xq{background:#17302b;border:1px solid #2b4a43;border-radius:14px;padding:14px;margin:10px 0;display:flex;flex-direction:column;gap:8px}.xq.ok{border-color:#3fa67a}.xq.no{border-color:#c0505a}
+.xl{display:flex;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:#1d3a34;cursor:pointer}
+.xo textarea,.xa textarea,.xa input,.xa select{width:100%;background:#10201d;color:inherit;border:1px solid #2b4a43;border-radius:10px;padding:9px;font:inherit}.xa input[type=radio]{width:auto}
+.xbtn,.xa button,.xb button,.exc button{background:#D3A667;color:#1b1b1b;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer}.xbtn{width:100%;margin:14px 0}
+.xk{color:#9fd6bf}.xs{text-align:center;padding:14px;background:#1d3a34;border-radius:14px}.xs b{font-size:1.8rem;display:block}
+.xc{background:#17302b;border:1px solid #2b4a43;border-radius:16px;padding:14px;margin:10px 0;display:flex;flex-direction:column;gap:8px}.xc small,.xq small{color:#9db8b0;display:block}
+.xm,.xb,.xp,.xr{display:flex;flex-wrap:wrap;gap:8px}.xr>*{flex:1}.xm span,.xp span{background:#1d3a34;border-radius:8px;padding:3px 10px;font-size:.85rem}.xst{color:#D3A667}
+.exc{background:#17302b;border:1px dashed #D3A667;border-radius:14px;padding:14px;margin:8px 0 18px;display:flex;flex-direction:column;gap:6px}.exc button{align-self:flex-start;margin-top:4px}
+.vid.xlk .vf{display:none}.vid.xlk::after{content:'🔒 خلّص امتحان المحاضرة اللي قبلها الأول عشان الفيديو ده يتفتح';display:block;padding:26px;text-align:center;background:#17302b;border-radius:14px;color:#D3A667}
+.xa{display:flex;flex-direction:column;gap:10px}.xa label{display:flex;flex-direction:column;gap:4px}.xa .pri{background:#3fa67a}
+.xrow{background:#17302b;border:1px solid #2b4a43;border-radius:12px;padding:10px}.xrow.fail{border-color:#c0505a;background:#2b1b1d}.xrow summary{cursor:pointer}
+
+/* ===== صورة السؤال (الطالب) — بتتقلّص مع الشاشة وبتحافظ على نسبتها ===== */
+.xi{margin:4px 0;display:flex;justify-content:center;align-items:center;background:#10201d;border:1px solid #2b4a43;border-radius:14px;overflow:hidden;padding:6px}
+.xi img{display:block;width:auto;max-width:100%;height:auto;max-height:min(62vh,560px);object-fit:contain;border-radius:10px;cursor:zoom-in}
+.xi-slot{min-height:0}
+.xz{position:fixed;inset:0;z-index:600;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(5,12,10,.93);cursor:zoom-out;animation:xzin .18s ease}
+.xz img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.xz button{position:absolute;top:max(14px,env(safe-area-inset-top));inset-inline-start:14px;width:40px;height:40px;border-radius:50%;border:1px solid #2b4a43;background:#17302b;color:#eaf3f0;font-size:1.1rem;cursor:pointer}
+@keyframes xzin{from{opacity:0}to{opacity:1}}
+
+/* ===== رفع صورة السؤال (الأدمن) ===== */
+.xu{display:flex;flex-direction:column;gap:8px}
+.xu-zone{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:22px 14px;border:2px dashed #3d6b60;border-radius:16px;background:linear-gradient(180deg,rgba(211,166,103,.06),rgba(63,166,122,.05));cursor:pointer;outline:none;transition:border-color .2s,background .2s,box-shadow .2s,transform .2s}
+.xu-zone svg{width:44px;height:44px;color:#D3A667;margin-bottom:4px;transition:transform .25s ease}
+.xu-zone b{font-size:1rem;color:#eaf3f0}
+.xu-zone span{color:#9fd6bf;font-size:.88rem;line-height:1.6}
+.xu-zone small{color:#7fa097;font-size:.78rem}
+.xu-zone:hover,.xu-zone:focus-visible{border-color:#D3A667;background:linear-gradient(180deg,rgba(211,166,103,.11),rgba(63,166,122,.06))}
+.xu-zone:focus-visible{box-shadow:0 0 0 3px rgba(211,166,103,.3)}
+.xu-zone.over{border-style:solid;border-color:#D3A667;background:rgba(211,166,103,.16);box-shadow:0 0 0 5px rgba(211,166,103,.18);transform:scale(1.01)}
+.xu-zone.over svg{transform:translateY(-5px)}
+.xu.busy .xu-zone{pointer-events:none;opacity:.55}
+.xu-pv{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid #2b4a43;border-radius:14px;background:#10201d}
+.xu-pv img{width:110px;height:80px;object-fit:cover;border-radius:10px;flex:none;background:#0b1715}
+.xu-meta{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.xu-meta b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xu-meta small{color:#9db8b0}
+.xu-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.xa .xu-btn{padding:6px 12px;border-radius:9px;background:#1d3a34;color:#eaf3f0;border:1px solid #2b4a43;font-weight:600}
+.xa .xu-btn:hover{border-color:#D3A667}
+.xa .xu-del{color:#ff9aa2}
+.xu-st{font-size:.85rem;min-height:0}
+.xu-st:empty{display:none}
+.xu-st.ok{color:#3fd38f}.xu-st.err{color:#ff9aa2}
+.xu.busy .xu-st::before{content:"";display:inline-block;width:13px;height:13px;margin-inline-end:8px;vertical-align:-2px;border:2px solid #3d6b60;border-top-color:#D3A667;border-radius:50%;animation:xusp .8s linear infinite}
+@keyframes xusp{to{transform:rotate(360deg)}}
+@media (max-width:520px){.xu-pv{flex-direction:column;align-items:stretch}.xu-pv img{width:100%;height:auto;max-height:220px;object-fit:contain}}
+@media (prefers-reduced-motion:reduce){.xu-zone,.xu-zone svg,.xz{transition:none;animation:none}.xu.busy .xu-st::before{animation-duration:2s}}
